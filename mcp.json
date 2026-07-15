@@ -1,0 +1,5 @@
+﻿{
+  "name": "thinking-tools",
+  "mcpUrl": "https://thinking-tools.mahendrakarpranay.workers.dev/mcp",
+  "tools": ["debate", "red_team", "audit_argument", "threat_model", "check_study"]
+}
